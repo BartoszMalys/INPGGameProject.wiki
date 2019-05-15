@@ -1,0 +1,9 @@
+Witam na stronie głównej projektu z przedmiotu Informatyczne Narzędzia Pracy Grupowej!
+
+Na tej stronie dowiesz się:
+
+-jak skutecznie i efektywnie commitować swój kod programu
+
+-zainstalować środowisko Unity
+
+-zarządzać swoim czasem pracy
